@@ -1,28 +1,46 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f5ef"><title>Словарная библиотека · English Study Space</title>
 <style>
-:root{--ink:#17263d;--muted:#64748b;--paper:#f7f5ef;--line:#d9dee5;--blue:#326b98;--soft:#edf3f8}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
-main{max-width:1050px;margin:auto;padding:26px 16px 55px}a{color:var(--blue);text-decoration:none;font-weight:700}
-header{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0}
-h1{font-size:clamp(28px,5vw,42px);margin:6px 0}h2{font-size:22px;margin:0 0 10px}h3{font-size:17px;margin:18px 0 8px}
-p,.muted{color:var(--muted)}input{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;margin-top:12px}
-.deck{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
-.card{border:1px solid var(--line);border-radius:13px;padding:13px;background:#fcfcfb}
-.en{font-weight:750}.ru{color:var(--muted)}.example{font-size:14px;color:#43546b;margin-top:5px}
-.tag{display:inline-block;background:var(--soft);color:#315d80;border-radius:99px;padding:4px 9px;font-size:12px;font-weight:750}
-footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
-</style></head><body><main><a href="./index.html">← Главная библиотека</a><header><div class="tag">Vocabulary practice</div><h1>Словарная библиотека</h1><p>Подборки слов и выражений с переводом и примерами.</p><input id="search" type="search" placeholder="Найти слово, перевод или тему…"></header><div id="decks"><p class="muted">Загружаем материалы…</p></div><footer>English Study Space · Vocabulary practice</footer></main>
+:root{--ink:#17263d;--muted:#64748b;--paper:#f7f5ef;--line:#d9dee5;--blue:#326b98;--soft:#edf3f8;--green:#287653;--greenbg:#eaf5ef;--amber:#93651c;--amberbg:#fbf3e4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:26px 16px 55px}a{color:var(--blue);text-decoration:none;font-weight:700}
+header{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0}h1{font-size:clamp(28px,5vw,42px);margin:6px 0}h2{font-size:22px;margin:0 0 8px}h3{font-size:17px;margin:18px 0 8px}p,.muted{color:var(--muted)}input{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;margin-top:12px}
+.deck{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0}.tag{display:inline-block;background:var(--soft);color:#315d80;border-radius:99px;padding:4px 9px;font-size:12px;font-weight:750}
+.study{border:1px solid var(--line);border-radius:16px;background:#fbfcfd;padding:15px;margin:12px 0 18px}.stats{font-size:13px;color:var(--muted)}.progress{height:6px;background:#e9edf1;border-radius:99px;overflow:hidden;margin:10px 0 14px}.progress span{display:block;height:100%;background:var(--blue);width:0}
+.flashcard{width:100%;min-height:190px;border:1px solid #dce4eb;border-radius:14px;background:#fff;padding:24px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;color:var(--ink);font:inherit;box-shadow:0 8px 24px #17263d08}.word{font-size:clamp(26px,5vw,38px);font-weight:850;line-height:1.25;overflow-wrap:anywhere}.translation{font-size:clamp(19px,3vw,25px);font-weight:700;margin-top:15px}.example{font-size:14px;color:#52647a;margin-top:8px;font-style:italic}.hint{font-size:13px;color:var(--muted);margin-top:14px}
+.controls{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:11px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}button.primary{background:var(--ink);color:#fff}button.know{background:var(--greenbg);border-color:#cce5d6;color:var(--green)}button.again{background:var(--amberbg);border-color:#eeddbb;color:var(--amber)}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;color:var(--blue);font-weight:700}.word-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin-top:12px}.word-item{border:1px solid var(--line);border-radius:11px;padding:10px;background:#fff}.word-item strong{display:block}.word-item span{color:var(--muted);font-size:14px}.empty{padding:20px;background:#fff;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}@media(max-width:540px){main{padding:20px 13px 40px}.deck{padding:15px}.controls button{flex:1 1 42%}}
+</style></head><body><main><a href="./index.html">← Главная библиотека</a>
+<header><div class="tag">Vocabulary practice</div><h1>Словарная библиотека</h1><p>Сначала вспомните значение слова, затем откройте перевод и отметьте результат.</p><input id="search" type="search" placeholder="Найти слово, перевод или тему…"></header>
+<div id="decks"><p class="muted">Загружаем материалы…</p></div><footer>English Study Space · Vocabulary practice</footer></main>
 <script>
-const root=document.getElementById('decks'), search=document.getElementById('search');let decks=[];
+const root=document.getElementById('decks'),search=document.getElementById('search');let decks=[];const sessions=new Map();
+const el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x;};
+const btn=(txt,cls,fn)=>{const x=el('button',cls,txt);x.type='button';x.addEventListener('click',fn);return x;};
 function render(){
- const q=search.value.trim().toLowerCase();const requested=new URLSearchParams(location.search).get('deck');root.replaceChildren();
- const matches=decks.map(d=>{const sections=(d.sections||[]).map(s=>({...s,cards:(s.cards||[]).filter(c=>!q||[d.title,s.name,c.en,c.ru,c.example].join(' ').toLowerCase().includes(q))})).filter(s=>s.cards.length);return {...d,sections};}).filter(d=>d.sections.length && (!requested || d.id===requested));
- if(!matches.length){root.textContent='Ничего не найдено.';return;}
- for(const d of matches){const box=document.createElement('section');box.className='deck';const h=document.createElement('h2');h.textContent=d.title;box.append(h);const desc=document.createElement('p');desc.className='muted';desc.textContent=d.description||'';box.append(desc);const level=document.createElement('span');level.className='tag';level.textContent=d.level||d.category||'';box.append(level);
- for(const s of d.sections){const sh=document.createElement('h3');sh.textContent=s.name;box.append(sh);const grid=document.createElement('div');grid.className='cards';for(const c of s.cards){const card=document.createElement('article');card.className='card';const en=document.createElement('div');en.className='en';en.textContent=c.en;card.append(en);const ru=document.createElement('div');ru.className='ru';ru.textContent=c.ru;card.append(ru);if(c.example){const ex=document.createElement('div');ex.className='example';ex.textContent=c.example;card.append(ex);}grid.append(card);}box.append(grid);}root.append(box);}
+ const q=search.value.trim().toLowerCase(),requested=new URLSearchParams(location.search).get('deck');root.replaceChildren();
+ const found=decks.map(d=>({...d,sections:(d.sections||[]).map((s,i)=>({...s,_i:i,cards:(s.cards||[]).filter(c=>!q||[d.title,s.name,c.en,c.ru,c.example].join(' ').toLowerCase().includes(q))})).filter(s=>s.cards.length)})).filter(d=>d.sections.length&&(!requested||d.id===requested));
+ if(!found.length){root.append(el('div','empty','Ничего не найдено. Попробуйте изменить запрос.'));return;}
+ found.forEach(d=>{const deck=el('section','deck');deck.append(el('h2','',d.title));if(d.description)deck.append(el('p','muted',d.description));deck.append(el('span','tag',d.level||d.category||''));
+ d.sections.forEach(s=>{deck.append(el('h3','',s.name));const key=d.id+'-'+s._i;let st=sessions.get(key);if(!st){st={order:s.cards.map((_,i)=>i),pos:0,shown:false,known:new Set(),repeat:new Set()};sessions.set(key,st);}
+ const panel=el('section','study'),stats=el('div','stats'),progress=el('div','progress'),fill=el('span');progress.append(fill);
+ const card=el('button','flashcard');card.type='button';const word=el('div','word'),translation=el('div','translation'),example=el('div','example'),hint=el('div','hint');card.append(word,translation,example,hint);
+ const controls=el('div','controls');
+ const prev=btn('← Назад','',()=>{st.pos=Math.max(0,st.pos-1);st.shown=false;update();});
+ const reveal=btn('Показать ответ','primary',()=>{st.shown=!st.shown;update();});
+ const next=btn('Далее →','',()=>{st.pos=(st.pos+1)%st.order.length;st.shown=false;update();});
+ const known=btn('✓ Знаю','know',()=>{const i=st.order[st.pos];st.known.add(i);st.repeat.delete(i);advance();});
+ const repeat=btn('↻ Повторить','again',()=>{const i=st.order[st.pos];st.repeat.add(i);st.known.delete(i);advance();});
+ const shuffle=btn('Перемешать','',()=>{for(let i=st.order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[st.order[i],st.order[j]]=[st.order[j],st.order[i]];}st.pos=0;st.shown=false;update();});
+ const reset=btn('Сбросить прогресс','',()=>{st.order=s.cards.map((_,i)=>i);st.pos=0;st.shown=false;st.known.clear();st.repeat.clear();update();});
+ controls.append(prev,reveal,next,known,repeat,shuffle,reset);
+ function advance(){st.pos=(st.pos+1)%st.order.length;st.shown=false;update();}
+ function update(){const c=s.cards[st.order[st.pos]];word.textContent=c.en;translation.textContent=st.shown?c.ru:'';example.textContent=st.shown?(c.example||''):'';translation.hidden=!st.shown;example.hidden=!st.shown;hint.textContent=st.shown?'Перевод и пример':'Нажмите на карточку или «Показать ответ»';reveal.textContent=st.shown?'Скрыть ответ':'Показать ответ';stats.textContent='Карточка '+(st.pos+1)+' из '+st.order.length+' · Знаю: '+st.known.size+' · Повторить: '+st.repeat.size;fill.style.width=(st.known.size/st.order.length*100)+'%';prev.disabled=st.pos===0;next.disabled=st.order.length<2;known.disabled=!st.shown;repeat.disabled=!st.shown;}
+ card.addEventListener('click',()=>{st.shown=!st.shown;update();});
+ controls.append;const details=el('details');details.append(el('summary','','Открыть весь список слов'));const list=el('div','word-list');s.cards.forEach(c=>{const item=el('div','word-item');item.append(el('strong','',c.en),el('span','',c.ru));if(c.example)item.append(el('div','example',c.example));list.append(item);});details.append(list);
+ panel.append(stats,progress,card,controls,details);update();deck.append(panel);
+ });root.append(deck);});
 }
-fetch('./library-data.json').then(r=>{if(!r.ok)throw new Error();return r.json();}).then(data=>{decks=data.decks||[];render();}).catch(()=>{root.textContent='Не удалось загрузить словарную библиотеку.';});
+fetch('./library-data.json').then(r=>{if(!r.ok)throw new Error();return r.json();}).then(data=>{decks=data.decks||[];render();}).catch(()=>{root.textContent='Не удалось загрузить словарную библиотеку. Обновите страницу позже.';});
 search.addEventListener('input',render);
 </script></body></html>
