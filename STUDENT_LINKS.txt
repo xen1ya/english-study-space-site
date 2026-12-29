@@ -1,0 +1,14 @@
+STUDENT LINKS
+
+After the site is published, use these separate entry pages:
+
+/students/student-01/
+/students/student-02/
+/students/student-03/
+/students/student-04/
+/students/student-05/
+
+Each page links to its homework folder and the shared library.
+
+PRIVACY:
+These are separate public URLs, not password-protected accounts. Anyone who has or discovers a URL can open the page and its contents. Do not put grades, personal details, private feedback, or confidential student information here.
