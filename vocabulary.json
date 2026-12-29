@@ -1,0 +1,1237 @@
+{
+  "version": 1,
+  "decks": [
+    {
+      "id": "everyday-english",
+      "title": "Everyday English: People, Things & Expressions",
+      "level": "A1–A2",
+      "category": "A1–A2",
+      "description": "Повседневные предметы, люди, действия и полезные выражения.",
+      "sections": [
+        {
+          "name": "Objects & Things",
+          "cards": [
+            {
+              "en": "grey (BrE) / gray (AmE)",
+              "ru": "серый",
+              "example": "The walls are grey."
+            },
+            {
+              "en": "fork",
+              "ru": "вилка",
+              "example": "Can I have a fork, please?"
+            },
+            {
+              "en": "shelf",
+              "ru": "полка",
+              "example": "The books are on the shelf."
+            },
+            {
+              "en": "dish",
+              "ru": "блюдо; тарелка; посуда",
+              "example": "This is my favourite dish."
+            },
+            {
+              "en": "butterfly",
+              "ru": "бабочка",
+              "example": "A butterfly is sitting on the flower."
+            },
+            {
+              "en": "leaf (plural: leaves)",
+              "ru": "лист растения или дерева",
+              "example": "A leaf fell from the tree."
+            },
+            {
+              "en": "mirror",
+              "ru": "зеркало",
+              "example": "Look in the mirror."
+            },
+            {
+              "en": "cupboard",
+              "ru": "шкаф; шкафчик для хранения",
+              "example": "The cups are in the cupboard."
+            },
+            {
+              "en": "sheet of paper",
+              "ru": "лист бумаги",
+              "example": "I need a sheet of paper."
+            },
+            {
+              "en": "trainers (BrE) / sneakers (AmE)",
+              "ru": "кроссовки",
+              "example": "I wear trainers every day."
+            }
+          ]
+        },
+        {
+          "name": "People & Society",
+          "cards": [
+            {
+              "en": "homeless people",
+              "ru": "бездомные люди",
+              "example": "The city helps homeless people."
+            },
+            {
+              "en": "domestic animals",
+              "ru": "домашние животные",
+              "example": "Dogs and cats are domestic animals."
+            },
+            {
+              "en": "pigeon",
+              "ru": "голубь",
+              "example": "A pigeon is eating bread."
+            },
+            {
+              "en": "waiter",
+              "ru": "официант",
+              "example": "The waiter brings our food."
+            }
+          ]
+        },
+        {
+          "name": "Actions & Expressions",
+          "cards": [
+            {
+              "en": "to treat",
+              "ru": "лечить; обращаться с кем-либо",
+              "example": "Doctors treat patients."
+            },
+            {
+              "en": "to make a video",
+              "ru": "снимать видео",
+              "example": "Let's make a video."
+            },
+            {
+              "en": "I work as a…",
+              "ru": "я работаю… (кем?)",
+              "example": "I work as a teacher."
+            },
+            {
+              "en": "to walk the red carpet",
+              "ru": "пройтись по красной ковровой дорожке",
+              "example": "The actors walk the red carpet."
+            },
+            {
+              "en": "to take a bribe",
+              "ru": "брать / получать взятку",
+              "example": "It is illegal to take a bribe."
+            },
+            {
+              "en": "in a hurry",
+              "ru": "в спешке; торопясь",
+              "example": "I'm in a hurry this morning."
+            }
+          ]
+        },
+        {
+          "name": "Food & Drinks",
+          "cards": [
+            {
+              "en": "French fries",
+              "ru": "картошка фри",
+              "example": "I'd like a burger and French fries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adjectives-feelings",
+      "title": "Everyday Adjectives & Feelings",
+      "level": "A1–A2",
+      "category": "A1–A2",
+      "description": "Прилагательные для описания чувств, внешности, погоды и повседневных вещей.",
+      "sections": [
+        {
+          "name": "Feelings & Emotions",
+          "cards": [
+            {
+              "en": "boring",
+              "ru": "скучный (о предмете, фильме, ситуации)",
+              "example": "The film is boring."
+            },
+            {
+              "en": "bored",
+              "ru": "испытывающий скуку; которому скучно",
+              "example": "I'm bored at home."
+            },
+            {
+              "en": "naughty",
+              "ru": "непослушный; озорной",
+              "example": "The naughty puppy ate my shoe."
+            },
+            {
+              "en": "angry",
+              "ru": "злой; сердитый",
+              "example": "She is angry with me."
+            },
+            {
+              "en": "scared",
+              "ru": "испуганный",
+              "example": "I'm scared of spiders."
+            },
+            {
+              "en": "happy",
+              "ru": "счастливый",
+              "example": "He looks happy today."
+            },
+            {
+              "en": "sad",
+              "ru": "грустный",
+              "example": "This song makes me sad."
+            },
+            {
+              "en": "tired",
+              "ru": "уставший",
+              "example": "I'm tired after work."
+            },
+            {
+              "en": "hungry",
+              "ru": "голодный",
+              "example": "Are you hungry?"
+            },
+            {
+              "en": "thirsty",
+              "ru": "испытывающий жажду",
+              "example": "I'm thirsty. Can I have some water?"
+            },
+            {
+              "en": "excited",
+              "ru": "взволнованный; в предвкушении",
+              "example": "We're excited about the trip."
+            },
+            {
+              "en": "afraid",
+              "ru": "испуганный; боящийся",
+              "example": "She's afraid of the dark."
+            }
+          ]
+        },
+        {
+          "name": "Appearance & Description",
+          "cards": [
+            {
+              "en": "beautiful",
+              "ru": "красивый",
+              "example": "It's a beautiful day."
+            },
+            {
+              "en": "handsome",
+              "ru": "красивый (о мужчине)",
+              "example": "He is a handsome man."
+            },
+            {
+              "en": "pretty",
+              "ru": "симпатичный; миловидный",
+              "example": "She has a pretty dress."
+            },
+            {
+              "en": "tall",
+              "ru": "высокий",
+              "example": "My brother is tall."
+            },
+            {
+              "en": "short",
+              "ru": "низкий; короткий",
+              "example": "The film is short."
+            },
+            {
+              "en": "young",
+              "ru": "молодой",
+              "example": "They are young."
+            },
+            {
+              "en": "old",
+              "ru": "старый; пожилой",
+              "example": "My grandfather is old."
+            },
+            {
+              "en": "cute",
+              "ru": "милый",
+              "example": "What a cute dog!"
+            },
+            {
+              "en": "funny",
+              "ru": "смешной",
+              "example": "This story is funny."
+            }
+          ]
+        },
+        {
+          "name": "Size, Quality & Everyday Description",
+          "cards": [
+            {
+              "en": "big",
+              "ru": "большой",
+              "example": "They live in a big house."
+            },
+            {
+              "en": "small",
+              "ru": "маленький",
+              "example": "I have a small bag."
+            },
+            {
+              "en": "long",
+              "ru": "длинный",
+              "example": "She has long hair."
+            },
+            {
+              "en": "new",
+              "ru": "новый",
+              "example": "I bought a new phone."
+            },
+            {
+              "en": "clean",
+              "ru": "чистый",
+              "example": "The kitchen is clean."
+            },
+            {
+              "en": "dirty",
+              "ru": "грязный",
+              "example": "Your shoes are dirty."
+            },
+            {
+              "en": "easy",
+              "ru": "лёгкий; простой",
+              "example": "This exercise is easy."
+            },
+            {
+              "en": "difficult",
+              "ru": "трудный",
+              "example": "The question is difficult."
+            },
+            {
+              "en": "interesting",
+              "ru": "интересный",
+              "example": "The book is interesting."
+            },
+            {
+              "en": "good",
+              "ru": "хороший",
+              "example": "It's a good idea."
+            },
+            {
+              "en": "bad",
+              "ru": "плохой",
+              "example": "The weather is bad."
+            },
+            {
+              "en": "cheap",
+              "ru": "дешёвый",
+              "example": "This café is cheap."
+            },
+            {
+              "en": "expensive",
+              "ru": "дорогой",
+              "example": "That watch is expensive."
+            },
+            {
+              "en": "multicoloured (BrE) / multicolored (AmE)",
+              "ru": "разноцветный",
+              "example": "She has a multicoloured bag."
+            }
+          ]
+        },
+        {
+          "name": "Weather & Temperature",
+          "cards": [
+            {
+              "en": "windy",
+              "ru": "ветреный",
+              "example": "It's windy today."
+            },
+            {
+              "en": "sunny",
+              "ru": "солнечный",
+              "example": "It's sunny outside."
+            },
+            {
+              "en": "rainy",
+              "ru": "дождливый",
+              "example": "It is a rainy day."
+            },
+            {
+              "en": "cloudy",
+              "ru": "облачный",
+              "example": "The sky is cloudy."
+            },
+            {
+              "en": "snowy",
+              "ru": "снежный",
+              "example": "We had a snowy winter."
+            },
+            {
+              "en": "cold",
+              "ru": "холодный",
+              "example": "The water is cold."
+            },
+            {
+              "en": "hot",
+              "ru": "жаркий",
+              "example": "It's hot in here."
+            },
+            {
+              "en": "warm",
+              "ru": "тёплый",
+              "example": "The room is warm."
+            },
+            {
+              "en": "cool",
+              "ru": "прохладный",
+              "example": "It's cool in the evening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thanksgiving",
+      "title": "Thanksgiving — Food, Family & Traditions",
+      "level": "A1–A2",
+      "category": "Special Topics",
+      "description": "Слова и выражения о праздничном застолье, семье и традициях Thanksgiving.",
+      "sections": [
+        {
+          "name": "Food, Family & Traditions",
+          "cards": [
+            {
+              "en": "get together",
+              "ru": "собираться вместе",
+              "example": "We get together with our family."
+            },
+            {
+              "en": "harvest",
+              "ru": "урожай",
+              "example": "The harvest is good this year."
+            },
+            {
+              "en": "relatives",
+              "ru": "родственники",
+              "example": "My relatives visit us."
+            },
+            {
+              "en": "feast",
+              "ru": "праздничное застолье",
+              "example": "We have a big feast."
+            },
+            {
+              "en": "feed",
+              "ru": "кормить",
+              "example": "I feed the dog every morning."
+            },
+            {
+              "en": "turkey",
+              "ru": "индейка",
+              "example": "We eat turkey for Thanksgiving."
+            },
+            {
+              "en": "stuffing",
+              "ru": "начинка",
+              "example": "The turkey has stuffing."
+            },
+            {
+              "en": "to roast",
+              "ru": "запекать в духовке",
+              "example": "We roast vegetables."
+            },
+            {
+              "en": "corn on the cob",
+              "ru": "кукуруза в початках",
+              "example": "I like corn on the cob."
+            },
+            {
+              "en": "mashed potatoes",
+              "ru": "картофельное пюре",
+              "example": "We have mashed potatoes for dinner."
+            },
+            {
+              "en": "give thanks",
+              "ru": "благодарить",
+              "example": "We give thanks for our family."
+            },
+            {
+              "en": "be grateful for",
+              "ru": "быть благодарным за",
+              "example": "I'm grateful for my friends."
+            },
+            {
+              "en": "pass the food",
+              "ru": "передавать еду за столом",
+              "example": "Could you pass the food, please?"
+            },
+            {
+              "en": "set the table",
+              "ru": "накрывать на стол",
+              "example": "Please set the table."
+            },
+            {
+              "en": "invite guests",
+              "ru": "приглашать гостей",
+              "example": "We invite guests for dinner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter-christmas",
+      "title": "Winter & Christmas Vocabulary",
+      "level": "A1–A2",
+      "category": "A1–A2",
+      "description": "Одна общая зимняя колода: погода, одежда, занятия, уют, Christmas и New Year.",
+      "sections": [
+        {
+          "name": "Winter Weather & Nature",
+          "cards": [
+            {
+              "en": "snow",
+              "ru": "снег",
+              "example": "The snow is white."
+            },
+            {
+              "en": "snowy",
+              "ru": "снежный",
+              "example": "It is a snowy day."
+            },
+            {
+              "en": "snowflake",
+              "ru": "снежинка",
+              "example": "A snowflake is falling."
+            },
+            {
+              "en": "snowball",
+              "ru": "снежок",
+              "example": "He threw a snowball."
+            },
+            {
+              "en": "ice",
+              "ru": "лёд",
+              "example": "The ice is thin."
+            },
+            {
+              "en": "icy",
+              "ru": "покрытый льдом; скользкий",
+              "example": "The road is icy."
+            },
+            {
+              "en": "freezing",
+              "ru": "морозный; очень холодный",
+              "example": "It's freezing outside."
+            },
+            {
+              "en": "cold",
+              "ru": "холодный",
+              "example": "My hands are cold."
+            },
+            {
+              "en": "warm",
+              "ru": "тёплый",
+              "example": "The room feels warm."
+            }
+          ]
+        },
+        {
+          "name": "Winter Clothes",
+          "cards": [
+            {
+              "en": "hat",
+              "ru": "шапка",
+              "example": "Put on your hat."
+            },
+            {
+              "en": "scarf",
+              "ru": "шарф",
+              "example": "I have a warm scarf."
+            },
+            {
+              "en": "gloves",
+              "ru": "перчатки",
+              "example": "Where are my gloves?"
+            },
+            {
+              "en": "coat",
+              "ru": "пальто; зимнее пальто",
+              "example": "Take your coat."
+            },
+            {
+              "en": "sweater",
+              "ru": "свитер",
+              "example": "This sweater is cosy."
+            },
+            {
+              "en": "boots",
+              "ru": "сапоги; ботинки",
+              "example": "I need warm boots."
+            },
+            {
+              "en": "put on warm clothes",
+              "ru": "надевать тёплую одежду",
+              "example": "Put on warm clothes before you go out."
+            },
+            {
+              "en": "take off your gloves",
+              "ru": "снимать перчатки",
+              "example": "You can take off your gloves inside."
+            }
+          ]
+        },
+        {
+          "name": "Winter Activities",
+          "cards": [
+            {
+              "en": "make a snow angel",
+              "ru": "делать ангела на снегу",
+              "example": "The children make a snow angel."
+            },
+            {
+              "en": "build a snowman",
+              "ru": "лепить снеговика",
+              "example": "Let's build a snowman."
+            },
+            {
+              "en": "go skiing",
+              "ru": "кататься на лыжах",
+              "example": "We go skiing in January."
+            },
+            {
+              "en": "go skating",
+              "ru": "кататься на коньках",
+              "example": "They go skating after school."
+            },
+            {
+              "en": "go sledging",
+              "ru": "кататься на санках",
+              "example": "We go sledging on the hill."
+            },
+            {
+              "en": "have a snowball fight",
+              "ru": "играть в снежки",
+              "example": "The kids have a snowball fight."
+            },
+            {
+              "en": "ski",
+              "ru": "кататься на лыжах",
+              "example": "I can ski."
+            },
+            {
+              "en": "skate",
+              "ru": "кататься на коньках",
+              "example": "Can you skate?"
+            },
+            {
+              "en": "winter holidays",
+              "ru": "зимние каникулы",
+              "example": "I love winter holidays."
+            },
+            {
+              "en": "watch films",
+              "ru": "смотреть фильмы",
+              "example": "We watch films at home."
+            },
+            {
+              "en": "stay at home",
+              "ru": "оставаться дома",
+              "example": "I want to stay at home today."
+            }
+          ]
+        },
+        {
+          "name": "Cosy Winter",
+          "cards": [
+            {
+              "en": "hot chocolate / hot cocoa",
+              "ru": "горячий шоколад",
+              "example": "I'd like a cup of hot chocolate."
+            },
+            {
+              "en": "drink hot cocoa",
+              "ru": "пить горячее какао",
+              "example": "We drink hot cocoa by the fire."
+            },
+            {
+              "en": "winter vibes",
+              "ru": "зимняя атмосфера",
+              "example": "This café has winter vibes."
+            },
+            {
+              "en": "Snow day!",
+              "ru": "день, когда из-за снега можно не идти на работу или учёбу",
+              "example": "It's a snow day, so school is closed."
+            }
+          ]
+        },
+        {
+          "name": "Christmas Vocabulary",
+          "cards": [
+            {
+              "en": "a Christmas tree",
+              "ru": "рождественская ёлка",
+              "example": "We decorate a Christmas tree."
+            },
+            {
+              "en": "a present / a gift",
+              "ru": "подарок",
+              "example": "I have a present for you."
+            },
+            {
+              "en": "a decoration",
+              "ru": "украшение",
+              "example": "This decoration is beautiful."
+            },
+            {
+              "en": "fairy lights",
+              "ru": "гирлянда",
+              "example": "The fairy lights look lovely."
+            },
+            {
+              "en": "a wreath",
+              "ru": "рождественский венок",
+              "example": "There is a wreath on the door."
+            },
+            {
+              "en": "a stocking",
+              "ru": "рождественский носок для подарков",
+              "example": "The stocking is by the fireplace."
+            },
+            {
+              "en": "a candy cane",
+              "ru": "карамельная трость",
+              "example": "The candy cane is red and white."
+            },
+            {
+              "en": "a cookie",
+              "ru": "печенье",
+              "example": "Would you like a cookie?"
+            },
+            {
+              "en": "Santa Claus",
+              "ru": "Санта-Клаус",
+              "example": "The children write to Santa Claus."
+            },
+            {
+              "en": "a reindeer",
+              "ru": "северный олень",
+              "example": "A reindeer pulls Santa's sleigh."
+            },
+            {
+              "en": "New Year's Eve",
+              "ru": "канун Нового года",
+              "example": "We celebrate on New Year's Eve."
+            }
+          ]
+        },
+        {
+          "name": "Christmas Actions",
+          "cards": [
+            {
+              "en": "decorate a tree",
+              "ru": "украшать ёлку",
+              "example": "We decorate the tree together."
+            },
+            {
+              "en": "wrap a present",
+              "ru": "упаковывать подарок",
+              "example": "I need to wrap a present."
+            },
+            {
+              "en": "celebrate Christmas",
+              "ru": "праздновать Рождество",
+              "example": "They celebrate Christmas with family."
+            },
+            {
+              "en": "exchange gifts",
+              "ru": "обмениваться подарками",
+              "example": "We exchange gifts on Christmas Day."
+            },
+            {
+              "en": "have a great holiday",
+              "ru": "отлично провести праздники",
+              "example": "Have a great holiday!"
+            }
+          ]
+        },
+        {
+          "name": "Winter & Christmas Expressions",
+          "cards": [
+            {
+              "en": "It's too cold!",
+              "ru": "Слишком холодно!",
+              "example": "It's too cold to go outside."
+            },
+            {
+              "en": "I'm freezing!",
+              "ru": "Я замерзаю!",
+              "example": "Close the window — I'm freezing!"
+            },
+            {
+              "en": "Let it snow!",
+              "ru": "Пусть идёт снег!",
+              "example": "Let it snow this Christmas!"
+            },
+            {
+              "en": "Hot chocolate fixes everything.",
+              "ru": "Горячий шоколад всё исправит.",
+              "example": "After a long walk, hot chocolate fixes everything."
+            },
+            {
+              "en": "Stay cosy!",
+              "ru": "Уютно тебе провести время!",
+              "example": "Stay cosy and enjoy the holidays!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-alone",
+      "title": "Home Alone — Useful Words & Phrases",
+      "level": "A1–A2",
+      "category": "A1–A2",
+      "description": "Полезная лексика и разговорные выражения по мотивам фильма Home Alone.",
+      "sections": [
+        {
+          "name": "Main Vocabulary",
+          "cards": [
+            {
+              "en": "home alone",
+              "ru": "один дома",
+              "example": "Kevin is home alone."
+            },
+            {
+              "en": "to be left alone",
+              "ru": "остаться одному",
+              "example": "He doesn't want to be left alone."
+            },
+            {
+              "en": "burglar",
+              "ru": "грабитель; вор-домушник",
+              "example": "The burglar is outside."
+            },
+            {
+              "en": "thief",
+              "ru": "вор",
+              "example": "The thief takes the bag."
+            },
+            {
+              "en": "to break into",
+              "ru": "проникнуть со взломом",
+              "example": "Someone tried to break into the house."
+            },
+            {
+              "en": "to steal",
+              "ru": "красть",
+              "example": "Don't steal other people's things."
+            },
+            {
+              "en": "to hide",
+              "ru": "прятаться",
+              "example": "The boy hides under the bed."
+            },
+            {
+              "en": "to lock the door",
+              "ru": "запирать дверь",
+              "example": "Remember to lock the door."
+            },
+            {
+              "en": "to set a trap",
+              "ru": "устроить ловушку",
+              "example": "He wants to set a trap."
+            },
+            {
+              "en": "a scary noise",
+              "ru": "страшный звук",
+              "example": "I heard a scary noise."
+            },
+            {
+              "en": "to be afraid of",
+              "ru": "бояться чего-либо",
+              "example": "Are you afraid of spiders?"
+            },
+            {
+              "en": "to scream",
+              "ru": "кричать",
+              "example": "She starts to scream."
+            },
+            {
+              "en": "to escape",
+              "ru": "сбежать",
+              "example": "The burglars try to escape."
+            },
+            {
+              "en": "to protect",
+              "ru": "защищать",
+              "example": "He wants to protect his home."
+            },
+            {
+              "en": "a mess",
+              "ru": "беспорядок",
+              "example": "The room is a mess."
+            },
+            {
+              "en": "a Christmas tree",
+              "ru": "рождественская ёлка",
+              "example": "The Christmas tree is beautiful."
+            },
+            {
+              "en": "ornaments",
+              "ru": "ёлочные украшения",
+              "example": "We put ornaments on the tree."
+            },
+            {
+              "en": "wrapping paper",
+              "ru": "упаковочная бумага",
+              "example": "The present is in red wrapping paper."
+            },
+            {
+              "en": "a present / gift",
+              "ru": "подарок",
+              "example": "I bought a present for my mum."
+            },
+            {
+              "en": "to decorate",
+              "ru": "украшать",
+              "example": "Let's decorate the house."
+            }
+          ]
+        },
+        {
+          "name": "Useful Spoken Expressions",
+          "cards": [
+            {
+              "en": "What's going on?",
+              "ru": "Что происходит?",
+              "example": "What's going on here?"
+            },
+            {
+              "en": "Leave me alone!",
+              "ru": "Оставь меня в покое!",
+              "example": "Please, leave me alone!"
+            },
+            {
+              "en": "Watch out!",
+              "ru": "Осторожно!",
+              "example": "Watch out! The floor is wet."
+            },
+            {
+              "en": "Be careful!",
+              "ru": "Будь осторожен!",
+              "example": "Be careful with that box."
+            },
+            {
+              "en": "I can handle it.",
+              "ru": "Я справлюсь.",
+              "example": "Don't worry. I can handle it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hype-shopping",
+      "title": "Hype, Trends & Shopping",
+      "level": "B1–B2",
+      "category": "B1–B2",
+      "description": "Лексика о трендах, покупках, ожиданиях и потребительском поведении.",
+      "sections": [
+        {
+          "name": "Hype & Trends",
+          "cards": [
+            {
+              "en": "to jump on the bandwagon",
+              "ru": "поддаться хайпу; присоединиться к популярному тренду",
+              "example": "Many people jumped on the bandwagon."
+            },
+            {
+              "en": "to be worth the hype",
+              "ru": "оправдывать шумиху вокруг себя",
+              "example": "The new series is worth the hype."
+            },
+            {
+              "en": "a sense of anticipation",
+              "ru": "чувство предвкушения",
+              "example": "There was a sense of anticipation before the launch."
+            },
+            {
+              "en": "trendy",
+              "ru": "модный; популярный",
+              "example": "That café is very trendy."
+            },
+            {
+              "en": "overrated",
+              "ru": "переоценённый",
+              "example": "I think the film is overrated."
+            },
+            {
+              "en": "underrated",
+              "ru": "недооценённый",
+              "example": "This little shop is underrated."
+            }
+          ]
+        },
+        {
+          "name": "Shopping & Consumer Behaviour",
+          "cards": [
+            {
+              "en": "to treat yourself",
+              "ru": "побаловать себя",
+              "example": "I decided to treat myself to a new bag."
+            },
+            {
+              "en": "deliberately",
+              "ru": "намеренно",
+              "example": "She deliberately chose the cheaper option."
+            },
+            {
+              "en": "to be a waste of money",
+              "ru": "быть пустой тратой денег",
+              "example": "That gadget was a waste of money."
+            },
+            {
+              "en": "help yourself",
+              "ru": "угощайся; берите сами",
+              "example": "There are snacks on the table — help yourself."
+            },
+            {
+              "en": "to resist the urge to",
+              "ru": "устоять перед желанием",
+              "example": "I tried to resist the urge to buy it."
+            },
+            {
+              "en": "to fall for something",
+              "ru": "попасться на что-либо; поверить чему-либо",
+              "example": "Don't fall for misleading adverts."
+            },
+            {
+              "en": "impulse purchase",
+              "ru": "импульсивная покупка",
+              "example": "It was an impulse purchase."
+            },
+            {
+              "en": "customer review",
+              "ru": "отзыв покупателя",
+              "example": "I always read a customer review first."
+            },
+            {
+              "en": "to spend money on",
+              "ru": "тратить деньги на",
+              "example": "I spend too much money on coffee."
+            },
+            {
+              "en": "to save up for",
+              "ru": "копить деньги на",
+              "example": "She's saving up for a laptop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goals-resolutions",
+      "title": "Goals, Resolutions & Personal Growth",
+      "level": "B1–B2",
+      "category": "B1–B2",
+      "description": "Лексика о целях, решимости, мотивации, привычках и преодолении трудностей.",
+      "sections": [
+        {
+          "name": "Goals & Motivation",
+          "cards": [
+            {
+              "en": "willpower",
+              "ru": "сила воли",
+              "example": "It takes willpower to change a habit."
+            },
+            {
+              "en": "determination",
+              "ru": "решимость; целеустремлённость",
+              "example": "Her determination helped her succeed."
+            },
+            {
+              "en": "ingenuity",
+              "ru": "изобретательность",
+              "example": "The project requires ingenuity."
+            },
+            {
+              "en": "multiple",
+              "ru": "многочисленный; множественный",
+              "example": "We discussed multiple options."
+            },
+            {
+              "en": "to evaluate",
+              "ru": "оценивать",
+              "example": "We need to evaluate the results."
+            },
+            {
+              "en": "to suggest",
+              "ru": "предлагать",
+              "example": "I suggest setting a clear goal."
+            },
+            {
+              "en": "current",
+              "ru": "текущий; нынешний",
+              "example": "What are your current priorities?"
+            },
+            {
+              "en": "certain",
+              "ru": "определённый; некоторый",
+              "example": "There are certain risks."
+            },
+            {
+              "en": "to be accountable for",
+              "ru": "нести ответственность за",
+              "example": "You are accountable for your decisions."
+            },
+            {
+              "en": "resolve to change",
+              "ru": "твёрдо решить измениться",
+              "example": "He resolved to change his routine."
+            },
+            {
+              "en": "temporal landmark",
+              "ru": "временной ориентир",
+              "example": "A new year can be a temporal landmark."
+            },
+            {
+              "en": "aspirational behaviours (BrE) / behaviors (AmE)",
+              "ru": "поведение, направленное на амбициозные цели",
+              "example": "Aspirational behaviours can support long-term goals."
+            },
+            {
+              "en": "set lofty resolutions",
+              "ru": "ставить амбициозные цели",
+              "example": "People often set lofty resolutions in January."
+            }
+          ]
+        },
+        {
+          "name": "Challenges & Progress",
+          "cards": [
+            {
+              "en": "bite off more than they can chew",
+              "ru": "брать на себя слишком много",
+              "example": "Don't bite off more than you can chew."
+            },
+            {
+              "en": "beat the odds",
+              "ru": "преодолеть трудности вопреки обстоятельствам",
+              "example": "They worked hard to beat the odds."
+            },
+            {
+              "en": "ambiguous goal",
+              "ru": "расплывчатая, неоднозначная цель",
+              "example": "“Be better” is an ambiguous goal."
+            },
+            {
+              "en": "set your sights on",
+              "ru": "нацелиться на что-либо",
+              "example": "She set her sights on a promotion."
+            },
+            {
+              "en": "make a misstep",
+              "ru": "допустить ошибку",
+              "example": "Everyone can make a misstep."
+            },
+            {
+              "en": "camaraderie",
+              "ru": "товарищество; дух команды",
+              "example": "There is a strong sense of camaraderie."
+            },
+            {
+              "en": "facing setbacks",
+              "ru": "сталкиваясь с неудачами",
+              "example": "Keep going when facing setbacks."
+            },
+            {
+              "en": "overcommit oneself",
+              "ru": "брать на себя слишком много обязательств",
+              "example": "Try not to overcommit yourself."
+            },
+            {
+              "en": "achieve a goal",
+              "ru": "достичь цели",
+              "example": "You can achieve a goal step by step."
+            },
+            {
+              "en": "stay motivated",
+              "ru": "сохранять мотивацию",
+              "example": "It's hard to stay motivated every day."
+            },
+            {
+              "en": "make progress",
+              "ru": "добиваться прогресса",
+              "example": "You're making progress."
+            },
+            {
+              "en": "overcome obstacles",
+              "ru": "преодолевать препятствия",
+              "example": "We can overcome obstacles together."
+            },
+            {
+              "en": "stick to a plan",
+              "ru": "придерживаться плана",
+              "example": "It's important to stick to a plan."
+            }
+          ]
+        },
+        {
+          "name": "Media & Language",
+          "cards": [
+            {
+              "en": "to dub",
+              "ru": "дублировать фильм; озвучивать персонажа",
+              "example": "They will dub the film into Spanish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twilight",
+      "title": "Twilight — Supernatural Vocabulary",
+      "level": "B1",
+      "category": "Special Topics",
+      "description": "Тематическая лексика по мотивам Twilight. Рекомендуемый уровень — B1.",
+      "sections": [
+        {
+          "name": "Supernatural Vocabulary",
+          "cards": [
+            {
+              "en": "werewolf",
+              "ru": "оборотень",
+              "example": "The story features a werewolf."
+            },
+            {
+              "en": "mind reading",
+              "ru": "чтение мыслей; телепатия",
+              "example": "Mind reading is one of the supernatural abilities."
+            },
+            {
+              "en": "super strength",
+              "ru": "сверхчеловеческая сила",
+              "example": "The character has super strength."
+            },
+            {
+              "en": "to foresee",
+              "ru": "предвидеть",
+              "example": "She can foresee the future."
+            },
+            {
+              "en": "immortality",
+              "ru": "бессмертие",
+              "example": "Immortality is a central theme."
+            },
+            {
+              "en": "to be obsessed with",
+              "ru": "быть одержимым кем-либо / чем-либо",
+              "example": "He is obsessed with the mystery."
+            },
+            {
+              "en": "to protect",
+              "ru": "защищать",
+              "example": "They promise to protect each other."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
