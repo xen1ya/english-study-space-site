@@ -22,7 +22,7 @@ function render(){
  const found=decks.map(d=>({...d,sections:(d.sections||[]).map((s,i)=>({...s,_i:i,cards:(s.cards||[]).filter(c=>!q||[d.title,s.name,c.en,c.ru,c.example].join(' ').toLowerCase().includes(q))})).filter(s=>s.cards.length)})).filter(d=>d.sections.length&&(!requested||d.id===requested));
  if(!found.length){root.append(el('div','empty','Ничего не найдено. Попробуйте изменить запрос.'));return;}
  found.forEach(d=>{const deck=el('section','deck');deck.append(el('h2','',d.title));if(d.description)deck.append(el('p','muted',d.description));deck.append(el('span','tag',d.level||d.category||''));
- d.sections.forEach(s=>{deck.append(el('h3','',s.name));const key=d.id+'-'+s._i;let st=sessions.get(key);if(!st){st={order:s.cards.map((_,i)=>i),pos:0,shown:false,known:new Set(),repeat:new Set()};sessions.set(key,st);}if(st.order.length!==s.cards.length){st.order=s.cards.map((_,i)=>i);st.pos=0;st.shown=false;st.known.clear();st.repeat.clear();}
+ d.sections.forEach(s=>{deck.append(el('h3','',s.name));const key=d.id+'-'+s._i+'-'+q;let st=sessions.get(key);if(!st){st={order:s.cards.map((_,i)=>i),pos:0,shown:false,known:new Set(),repeat:new Set()};sessions.set(key,st);}if(st.order.length!==s.cards.length){st.order=s.cards.map((_,i)=>i);st.pos=0;st.shown=false;st.known.clear();st.repeat.clear();}
  const panel=el('section','study'),stats=el('div','stats'),progress=el('div','progress'),fill=el('span');progress.append(fill);
  const card=el('button','flashcard');card.type='button';const word=el('div','word'),translation=el('div','translation'),example=el('div','example'),hint=el('div','hint');card.append(word,translation,example,hint);
  const controls=el('div','controls');
