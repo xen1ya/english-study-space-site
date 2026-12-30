@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5ef">
+<title>Teacher's Space · English Study Space</title>
+<style>
+:root{--ink:#17263d;--muted:#64748b;--paper:#f7f5ef;--line:#d9dee5;--blue:#326b98;--soft:#edf3f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:auto;padding:30px 18px 55px}
+header{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;margin:14px 0 24px}
+.kicker{color:var(--blue);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(30px,6vw,44px);margin:8px 0}
+h2{font-size:21px;margin:0 0 12px}
+p{color:var(--muted);margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px;color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:#8eb2cf;transform:translateY(-2px)}
+.card h3{font-size:19px;margin:0 0 5px}
+.card p{font-size:14px}
+.tag{display:inline-block;background:var(--soft);color:#315d80;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:800;margin-bottom:10px}
+.section{margin:24px 0}
+.quick{background:var(--soft);border:1px solid #d5e1eb;border-radius:17px;padding:18px;margin-top:22px}
+.quick a{color:var(--blue);font-weight:750;text-decoration:none}
+.note{font-size:12px;color:var(--muted);margin-top:22px}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">English Study Space · Teacher area</div>
+<h1>Teacher's Space</h1>
+<p>Преподавательский кабинет: быстрый доступ к ученикам, домашним заданиям и учебной библиотеке.</p>
+</header>
+<section class="section">
+<h2>Ученические кабинеты</h2>
+<div class="grid">
+<a class="card" href="../students/student-01/"><span class="tag">STUDENT 01</span><h3>Sandra →</h3><p>Открыть кабинет ученицы</p></a>
+<a class="card" href="../students/student-02/"><span class="tag">STUDENT 02</span><h3>Lesha →</h3><p>Открыть кабинет ученика</p></a>
+<a class="card" href="../students/student-03/"><span class="tag">STUDENT 03</span><h3>Diana →</h3><p>Открыть кабинет ученицы</p></a>
+<a class="card" href="../students/student-04/"><span class="tag">STUDENT 04</span><h3>Nastya →</h3><p>Открыть кабинет ученицы</p></a>
+<a class="card" href="../students/student-05/"><span class="tag">STUDENT 05</span><h3>Yulya and Kostya →</h3><p>Открыть общий кабинет</p></a>
+</div>
+</section>
+<section class="section">
+<h2>Быстрый доступ к домашним заданиям</h2>
+<div class="grid">
+<a class="card" href="../students/student-01/homework/"><h3>Sandra · Homework →</h3><p>Домашние задания</p></a>
+<a class="card" href="../students/student-02/homework/"><h3>Lesha · Homework →</h3><p>Домашние задания</p></a>
+<a class="card" href="../students/student-03/homework/"><h3>Diana · Homework →</h3><p>Домашние задания</p></a>
+<a class="card" href="../students/student-04/homework/"><h3>Nastya · Homework →</h3><p>Домашние задания</p></a>
+<a class="card" href="../students/student-05/homework/"><h3>Yulya and Kostya · Homework →</h3><p>Домашние задания</p></a>
+</div>
+</section>
+<div class="quick">
+<strong>Общие учебные материалы</strong>
+<p><a href="../library.html">Словарная библиотека →</a>　·　<a href="../Grammar/index.html">Грамматика →</a>　·　<a href="../index.html">Главная страница сайта →</a></p>
+</div>
+<p class="note">Важно: это отдельная страница без пароля. Любой, кто получит её адрес, сможет открыть её и увидеть ссылки на ученические кабинеты. Не размещайте здесь личные данные.</p>
+<footer>English Study Space · Teacher's Space</footer>
+</main>
+</body>
+</html>
